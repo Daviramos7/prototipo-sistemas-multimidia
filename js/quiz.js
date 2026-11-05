@@ -16,17 +16,19 @@ const Quiz = (() => {
     const rodada = sortear(); let i = 0, acertos = 0;
     const mostrar = () => {
       const p = rodada[i];
-      el.innerHTML = `<div class="cartao"><p class="subtitulo">Pergunta ${i+1} de ${rodada.length}</p>
-        <h2 style="margin-top:0">${p.pergunta}</h2>
-        ${p.midia ? `<div class="midia">${App.midiaHTML(p.midia)}</div>` : ''}
-        <div id="ops">${p.ops.map((o,k)=>`<button class="opcao" data-k="${k}">${o.t}</button>`).join('')}</div>
+      el.innerHTML = `<div class="quiz-passos" aria-hidden="true">${rodada.map((r,k)=>`<i class="${r.res||(k===i?'atual':'')}"></i>`).join('')}</div>
+        <p class="contexto">Pergunta ${i+1} de ${rodada.length}</p>
+        <h2 class="pergunta">${p.pergunta}</h2>
+        ${p.midia ? App.midiaHTML(p.midia) : ''}
+        <div id="ops">${p.ops.map((o,k)=>`<button class="opcao" data-k="${k}"><span class="letra">${'ABCD'[k]}</span><span>${o.t}</span></button>`).join('')}</div>
         <div class="feedback" id="fb" aria-live="polite"></div>
-        <div class="navegacao"><span></span><button class="btn" id="prox" hidden>${i+1<rodada.length?'Próxima →':'Ver resultado'}</button></div></div>`;
+        <div class="navegacao"><span></span><button class="btn" id="prox" hidden>${i+1<rodada.length?'Próxima pergunta':'Ver resultado'}</button></div>`;
       el.querySelectorAll('.opcao').forEach(b => b.onclick = () => {
         const o = p.ops[b.dataset.k];
         el.querySelectorAll('.opcao').forEach((x,k)=>{ x.disabled = true; if(p.ops[k].certa) x.classList.add('certa'); });
+        p.res = o.certa?'certo':'errado';
         if(o.certa){ acertos++; tocar('acerto'); } else { b.classList.add('errada'); tocar('erro'); }
-        el.querySelector('#fb').innerHTML = (o.certa?'✅ Correto! ':'❌ Não foi dessa vez. ') + (p.explicacao||'');
+        el.querySelector('#fb').innerHTML = `<strong>${o.certa?'Correto.':'Incorreto.'}</strong> ${p.explicacao||''}`;
         el.querySelector('#prox').hidden = false;
       });
       el.querySelector('#prox').onclick = () => { i++; i < rodada.length ? mostrar() : fim(); };
@@ -34,9 +36,10 @@ const Quiz = (() => {
     const fim = () => {
       const pct = Math.round(acertos / rodada.length * 100);
       tocar(pct >= 60 ? 'aprovado' : 'reprovado');
-      el.innerHTML = `<div class="cartao resultado"><p class="subtitulo">Seu resultado</p>
-        <div class="pct">${pct}%</div><p>Você acertou ${acertos} de ${rodada.length} perguntas.</p>
-        <button class="btn" id="denovo">Tentar de novo (novas perguntas)</button></div>`;
+      el.innerHTML = `<div class="resultado"><div class="quiz-passos" aria-hidden="true">${rodada.map(r=>`<i class="${r.res}"></i>`).join('')}</div>
+        <p class="contexto">Seu resultado</p><div class="pct ${pct>=60?'bom':'ruim'}">${pct}%</div>
+        <p>Você acertou ${acertos} de ${rodada.length} perguntas.${pct<60?' Revise os módulos e tente de novo.':''}</p>
+        <button class="btn" id="denovo">Refazer com novas perguntas</button></div>`;
       el.querySelector('#denovo').onclick = () => iniciar(el);
     };
     mostrar();
