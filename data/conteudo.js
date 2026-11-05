@@ -8,7 +8,7 @@
 // src vazio ('') = mostra placeholder até a mídia ficar pronta.
 // ============================================================
 window.CONTEUDO = {
-  titulo: 'TEMA DO PROTÓTIPO',
+  titulo: 'Áudio Digital para Sistemas Multimídia',
   subtitulo: 'Material didático interativo — Sistemas Multimídia',
   disciplina: 'Sistemas Multimídia — Uninassau',
   integrantes: [
