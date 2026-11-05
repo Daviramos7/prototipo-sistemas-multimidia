@@ -18,7 +18,7 @@ window.CONTEUDO = {
     'João Mariano Leite Valadares — 01744166',
     'Luiz Fellipe Lima De Araujo — 01681710',
   ],
-  apresentacao: 'Texto de apresentação do tema.',
+  apresentacao: 'Um material interativo para entender como o tema funciona na prática. Escolha qualquer módulo para começar, na ordem que preferir.',
   capa:   { tipo: 'imagem', src: '', alt: '', legenda: 'Imagem de capa (matricial, original do grupo)' },
   trilha: { tipo: 'midi', src: '', legenda: 'Trilha de fundo em MIDI composta pelo grupo' },
   modulos: [
