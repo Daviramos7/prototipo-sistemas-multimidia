@@ -14,6 +14,13 @@ não redesenhar nada. Na dúvida, **pare e pergunte ao humano** antes de agir. I
 Se o humano pedir algo vago tipo "deixa mais bonito", **não invente**: pergunte o que exatamente, com opções concretas,
 e espere a resposta.
 
+## Identidade visual (fixa)
+Conceito: **mesa de edição**. O menu é uma timeline de faixas, a home abre com uma forma de onda e a barra de progresso é uma agulha de reprodução.
+- Cores: papel `#E9ECF1`, tinta `#16213A`, branco, cinza `#5A6478`, linha `#C5CCD8`, sinal `#E8452C`.
+- Fontes: Bricolage Grotesque (títulos) e Atkinson Hyperlegible (texto).
+- Proibido: emojis como ícone, rótulos em CAIXA ALTA, cards com sombra, gradientes, animação de entrada em cada seção, `→` em botão.
+- Por tema, o máximo permitido é trocar `--sinal`/`--sinal-fundo` no `:root` — e só se o humano pedir, com o valor.
+
 ## O que você PODE editar sem perguntar
 - `data/conteudo.js` — textos, módulos, blocos e caminhos de mídia do tema.
 - `data/perguntas.js` — banco do quiz (manter **≥ 15** perguntas; `quantidade` fica **5**).
