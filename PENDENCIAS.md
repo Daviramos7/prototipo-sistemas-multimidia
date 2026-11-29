@@ -3,15 +3,16 @@
 Tudo **original, feito por vocês**. Guardem o **cru** em `bruto/` e o **final** em `assets/`.
 Depois preencham o `src` no `data/conteudo.js` (procurem pela legenda) — ou peçam pro Claude encaixar.
 
-| # | Mídia | Arquivo final | Onde aparece | Como fazer |
-|---|---|---|---|---|
-| 1 | Vídeo (bruto da rotoscopia) | `bruto/video-referencia.mp4` | só relatório | Celular no tripé/apoiado, colega fazendo um movimento de 2–3 s (acenar, pular, chutar). Fundo liso, boa luz |
-| 2 | **Animação (rotoscopia)** | `assets/animacao/rotoscopia.webm` (ou .gif) | capa (início) e módulo 2 | Krita: importar o vídeo, desenhar por cima a 12 qps com a mesa, exportar |
-| 3 | Vídeo (making of) | `assets/video/making-of.mp4` | módulo 2 | Gravar a tela do Krita desenhando (Win+Alt+R no Windows ou OBS) + trechos da gravação. Editar no CapCut, 1–2 min |
-| 4 | Imagem matricial | `assets/img/mesa-krita.jpg` | módulo 3 | Foto da mesa digitalizadora com o Krita aberto (ou print da tela com a camada do vídeo por baixo) |
-| 5 | MIDI | `assets/midi/trilha.mid` | início | Melodia de 15–30 s no MuseScore → Exportar .mid |
-| 6 | Áudio | `assets/audio/narracao-2d.mp3` | módulo 4 | Gravar 20–40 s explicando quadro a quadro × interpolação; tratar no Audacity (guardar o bruto) |
-| 7 | Áudio | `assets/audio/acerto.mp3`, `erro.mp3`, `aprovado.mp3`, `reprovado.mp3` | quiz (`data/perguntas.js`) | Sons curtos gravados por vocês |
+Todas as 6 mídias estão no site. Falta: relatório, slides e ensaio da apresentação.
+
+## Já feito (mídias do grupo)
+- `assets/img/mesa-krita.jpg` — foto da mesa com o Krita, módulo 3 (original em `bruto/`)
+- `assets/midi/trilha.mid` — trilha "Rock Instrumental" (bateria + baixo) no MuseScore, início
+- `assets/animacao/rotoscopia.mp4/.webm` — rotoscopia (Krita + Huion H420X), capa e módulo 2
+- `assets/video/antes-depois.mp4` — vídeo do colega × rotoscopia lado a lado, módulo 2
+- `assets/audio/narracao-2d.mp3` — narração tratada, módulo 4 (bruto em `bruto/`; pode ser trocada pela versão tratada do colega)
+- `assets/video/timelapse-krita.mp4` — timelapse 10x do desenho do 1º quadro no Krita, módulo 3 (gravação de 3 min em `bruto/`)
+- `assets/audio/quiz-*.mp3` — sons do quiz (brutos `.ogg` em `bruto/`)
 
 ## Já feito (em código)
 - `assets/svg/keyframes-intermediarios.svg` — vetor, módulo 1

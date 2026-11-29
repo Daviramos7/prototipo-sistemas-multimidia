@@ -1,0 +1,5 @@
+bruto/*.kra
+bruto/*.kra~
+assets/video/_*.png
+bruto/quadros-referencia/
+bruto/*.log

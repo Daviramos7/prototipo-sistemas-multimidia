@@ -21,8 +21,8 @@ window.CONTEUDO = {
     'Luiz Fellipe Lima De Araujo — 01681710',
   ],
   apresentacao: 'Da prancheta da Disney aos jogos em tempo real: como a ilusão de movimento é criada e como o computador mudou a forma de animar. Escolha um módulo para começar, na ordem que preferir.',
-  capa:   { tipo: 'animacao', src: '', alt: 'Animação rotoscopiada desenhada pelo grupo na mesa digitalizadora', legenda: 'Nossa rotoscopia: um colega filmado e redesenhado quadro a quadro na mesa digitalizadora' },
-  trilha: { tipo: 'midi', src: '', legenda: 'Trilha de abertura composta pelo grupo em MIDI. Aperte play para ouvir enquanto navega' },
+  capa:   { tipo: 'animacao', src: 'assets/animacao/rotoscopia.mp4', webm: 'assets/animacao/rotoscopia.webm', alt: 'Animação rotoscopiada desenhada pelo grupo na mesa digitalizadora', legenda: 'Nossa rotoscopia: um colega filmado e redesenhado quadro a quadro na mesa digitalizadora' },
+  trilha: { tipo: 'midi', src: 'assets/midi/trilha.mid', legenda: 'Trilha de abertura composta pelo grupo em MIDI. Aperte play para ouvir enquanto navega' },
   modulos: [
 
     // ---------------------------------------------------------- 1
@@ -64,8 +64,8 @@ window.CONTEUDO = {
             { tipo: 'texto', texto: '<strong>Na película:</strong> desenhar ou riscar direto no filme, como fazia Norman McLaren. <strong>Areia:</strong> performance ao vivo sobre uma mesa de luz, como as de Ilana Yahav. <strong>Scanimate:</strong> computador analógico que gerava gráficos em movimento para TV. <strong>Limited animation:</strong> animação simplificada e econômica, comum nos desenhos de TV dos anos 60 e 70.' },
           ] },
         ] },
-        { tipo: 'midia', m: { tipo: 'video', src: '', legenda: 'Making of: gravando o colega para a rotoscopia e desenhando por cima na mesa digitalizadora' } },
-        { tipo: 'midia', m: { tipo: 'animacao', src: '', legenda: 'Resultado: o movimento real redesenhado quadro a quadro' } },
+        { tipo: 'midia', m: { tipo: 'video', src: 'assets/video/antes-depois.mp4', legenda: 'Antes e depois: à esquerda, o vídeo do colega filmado pelo grupo; à direita, o mesmo movimento redesenhado quadro a quadro na mesa digitalizadora (21 quadros, 12 por segundo)' } },
+        { tipo: 'midia', m: { tipo: 'animacao', src: 'assets/animacao/rotoscopia.mp4', webm: 'assets/animacao/rotoscopia.webm', alt: 'Desenho em traço preto de um rapaz dando joinha com as duas mãos, em loop', legenda: 'Resultado: o movimento real redesenhado quadro a quadro' } },
         { tipo: 'saibaMais', titulo: 'Por que fizemos rotoscopia?', texto: 'Porque ela junta o tradicional e o digital: o vídeo é captado com câmera digital, e o desenho quadro a quadro é feito com mesa digitalizadora em vez de papel. É exatamente a ideia da animação assistida por computador, do próximo módulo.' },
       ] },
 
@@ -91,7 +91,8 @@ window.CONTEUDO = {
             { tipo: 'texto', texto: 'Em formato de vídeo digital, a animação pode ser distribuída de forma simples e barata — em mídia física ou pela internet.' },
           ] },
         ] },
-        { tipo: 'midia', m: { tipo: 'imagem', src: '', alt: 'Mesa digitalizadora ao lado do computador com o Krita aberto', legenda: 'Nosso "sistema de pintura": mesa digitalizadora e Krita, com a camada do vídeo por baixo do desenho' } },
+        { tipo: 'midia', m: { tipo: 'imagem', src: 'assets/img/mesa-krita.jpg', alt: 'Monitor vertical com o Krita aberto mostrando a rotoscopia sobre o vídeo, e a mesa digitalizadora com a caneta em primeiro plano', legenda: 'Nosso "sistema de pintura": mesa digitalizadora e Krita, com a camada do vídeo por baixo do desenho' } },
+        { tipo: 'midia', m: { tipo: 'video', src: 'assets/video/timelapse-krita.mp4', legenda: 'Timelapse (10x): desenhando o primeiro quadro da nossa rotoscopia no Krita, com a mesa digitalizadora, por cima da camada do vídeo de referência' } },
         { tipo: 'saibaMais', titulo: 'Lei de Moore e o barateamento', texto: 'Gordon Moore, fundador da Intel, observou que a densidade de transistores nos processadores dobrava periodicamente. Com computadores e periféricos (scanners, câmeras, mesas) cada vez mais baratos, produzir animação deixou de ser privilégio de grandes estúdios.' },
       ] },
 
@@ -112,7 +113,7 @@ window.CONTEUDO = {
             { tipo: 'texto', texto: 'São <strong>interpolações bidimensionais entre imagens</strong>: setores da imagem de origem são capturados e aplicados nos setores correspondentes da imagem de destino. Na edição, o animador marca quais pontos de uma imagem correspondem a quais pontos da outra.' },
           ] },
         ] },
-        { tipo: 'midia', m: { tipo: 'audio', src: '', legenda: 'Narração: um integrante explica a diferença entre quadro a quadro e interpolação' } },
+        { tipo: 'midia', m: { tipo: 'audio', src: 'assets/audio/narracao-2d.mp3', legenda: 'Narração: um integrante explica a diferença entre quadro a quadro e interpolação' } },
         { tipo: 'saibaMais', titulo: 'Onde você vê animação 2D por objetos?', texto: 'Em vinhetas de TV, animações de interface (botões, menus, transições), infográficos e jogos 2D. Os próprios diagramas animados deste site são objetos vetoriais interpolados pelo navegador.' },
       ] },
 

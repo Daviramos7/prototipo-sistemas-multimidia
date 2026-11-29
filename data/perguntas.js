@@ -3,7 +3,7 @@
 window.CONFIG_QUIZ = {
   quantidade: 5,
   minimoBanco: 15,
-  sons: { acerto: '', erro: '', aprovado: '', reprovado: '' }, // ex.: 'assets/audio/acerto.mp3'
+  sons: { acerto: 'assets/audio/quiz-acerto.mp3', erro: 'assets/audio/quiz-erro.mp3', aprovado: 'assets/audio/quiz-aprovado.mp3', reprovado: 'assets/audio/quiz-reprovado.mp3' }, // ex.: 'assets/audio/acerto.mp3'
 };
 window.PERGUNTAS = [
   // 1 — O que é animação
