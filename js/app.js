@@ -14,7 +14,12 @@ const App = (() => {
       case 'audio':  return `<figure class="midia"><audio controls src="${m.src}"></audio>${leg}</figure>`;
       case 'video':  return `<figure class="midia"><video controls src="${m.src}" ${m.poster?`poster="${m.poster}"`:''}></video>${leg}</figure>`;
       case 'midi':   return `<figure class="midia"><midi-player src="${m.src}" sound-font></midi-player>${leg}</figure>`;
-      case 'animacao': return `<figure class="midia"><object type="image/svg+xml" data="${m.src}" aria-label="${m.alt||''}"></object>${leg}</figure>`;
+      case 'animacao':
+        if(/\.(mp4|webm)$/i.test(m.src)){
+          const fontes = [m.webm && `<source src="${m.webm}" type="video/webm">`, `<source src="${m.src}" type="video/${m.src.toLowerCase().endsWith('.webm')?'webm':'mp4'}">`].filter(Boolean).join('');
+          return `<figure class="midia"><video autoplay loop muted playsinline controls aria-label="${m.alt||''}">${fontes}</video>${leg}</figure>`;
+        }
+        return `<figure class="midia"><object type="image/svg+xml" data="${m.src}" aria-label="${m.alt||''}"></object>${leg}</figure>`;
       default: return '';
     }
   }
